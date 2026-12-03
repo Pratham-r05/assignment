@@ -1,3 +1,15 @@
 node_modules/
 .env
-results/
+
+# Personal working log, kept off the public repo
+progress.md
+
+# Run outputs: only the runs REPORT.md cites are committed (see results/README.md)
+results/*
+!results/README.md
+!results/analyze_run.py
+!results/repeat/
+!results/gemini25-checklist/
+!results/band-exp/
+!results/holdout/
+!results/holdout2/
