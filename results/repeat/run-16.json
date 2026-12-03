@@ -1,0 +1,482 @@
+[
+  {
+    "id": "a01",
+    "questionId": "q1",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "4/4\n\nThis is an excellent answer that covers all the key points. The student clearly explains that hashing maps keys to indices for direct access, leading to average O(1) performance. They correctly identify collisions as the cause of slowdown and explain that this necessitates traversing a chain (or similar structure), leading to O(n) in the worst case. The student also thoughtfully mentions common reasons for frequent collisions (bad hash function, full table without resizing).",
+    "error": null
+  },
+  {
+    "id": "a02",
+    "questionId": "q1",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "4/4\n\nThe student provides an excellent answer that fully addresses the prompt. They correctly explain that the hash function directly maps keys to positions, enabling direct access. They also accurately identify collisions as the primary reason for slowdown, comparing the worst-case scenario to a linear search (O(n)). Furthermore, they offer practical solutions like using a good hash function and managing table fullness, demonstrating a solid understanding of hash table performance.",
+    "error": null
+  },
+  {
+    "id": "a03",
+    "questionId": "q1",
+    "professorScore": 1,
+    "aiScore": 0,
+    "raw": "0/4\n\nThe student's answer is entirely incorrect. Hash tables do not keep keys in sorted order internally, and therefore do not use binary search. This fundamental misunderstanding means that the explanation for why they are fast and why they get slow is also wrong. The concept of hashing directly mapping to a location is entirely absent.",
+    "error": null
+  },
+  {
+    "id": "a04",
+    "questionId": "q2",
+    "professorScore": 2,
+    "aiScore": 4,
+    "raw": "4/4\n\nThe student correctly identifies that linked lists are dynamic and can grow, which is a key advantage over the fixed-size nature of arrays. This directly relates to the concept of efficient insertions and deletions, as the ability to grow implies adding elements without the overhead of resizing and copying that a fixed-size array might require.",
+    "error": null
+  },
+  {
+    "id": "a05",
+    "questionId": "q2",
+    "professorScore": 3,
+    "aiScore": 4,
+    "raw": "4/4\n\nThis is an excellent answer. It correctly identifies that linked lists excel at efficient insertions and deletions, particularly at the beginning of the list, which is a direct consequence of their pointer-based structure. The real-world example of a \"queue of jobs\" is a perfect illustration of this advantage. The student also accurately contrasts this with the costly element shifting required for array insertions at index 0.",
+    "error": null
+  },
+  {
+    "id": "a06",
+    "questionId": "q3",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "4/4\n\nThe student's answer is excellent. It correctly identifies the primary consequence of a missing base case (stack overflow) and provides the correct solution (adding a base case and ensuring progress towards it). The explanation is clear, concise, and even includes a relevant Python-specific error and a concrete example.",
+    "error": null
+  },
+  {
+    "id": "a07",
+    "questionId": "q3",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "1/4\n\nThe student correctly identifies that the program will never end. However, they miss the crucial technical term \"stack overflow\" which is the specific error that occurs due to the lack of a base case in a recursive function. While an infinite loop *is* a consequence, the underlying mechanism is the exhaustion of the call stack. To fix it, they need to explicitly mention adding a base case.",
+    "error": null
+  },
+  {
+    "id": "a08",
+    "questionId": "q3",
+    "professorScore": 1,
+    "aiScore": 4,
+    "raw": "4/4\n\nThe student correctly identifies \"stack overflow\" as the consequence of a missing base case and accurately explains the mechanism. They also provide a clear and comprehensive solution: adding a condition that stops recursion and ensuring progress towards that base case with each recursive call. This answer is excellent and covers all key aspects.",
+    "error": null
+  },
+  {
+    "id": "a09",
+    "questionId": "q2",
+    "professorScore": 2,
+    "aiScore": 1,
+    "raw": "1/4\n\nWhile it's true that linked lists can be more flexible when the number of elements is unknown, this isn't the *primary* reason why you'd choose a linked list over an array. The core advantage of linked lists lies in their efficient insertion and deletion operations, especially in the middle of the list. The unknown size is more of a consequence of dynamic sizing, which arrays can also achieve with resizing, albeit with potential performance overhead. A better answer would focus on the time complexity of inserts/deletes.",
+    "error": null
+  },
+  {
+    "id": "a10",
+    "questionId": "q1",
+    "professorScore": 3,
+    "aiScore": 4,
+    "raw": "4/4\n\nThis is an excellent answer that directly addresses both parts of the question. It correctly explains that hashing provides a direct index (O(1) complexity) and identifies collisions as the cause of slowdown, detailing common collision resolution strategies like chaining/probing and explaining the resulting linear search within a bucket. The example is also clear and illustrative.",
+    "error": null
+  },
+  {
+    "id": "a11",
+    "questionId": "q2",
+    "professorScore": 4,
+    "aiScore": 1,
+    "raw": "1/4\n\nWhile it's true that linked lists can sometimes use less memory than arrays (especially for sparse data where an array might have many unused slots), this isn't the primary or most common reason for choosing a linked list. The core advantage of linked lists, and what the question is really probing for, is their efficiency in performing insertions and deletions in the middle of the list without shifting elements.",
+    "error": null
+  },
+  {
+    "id": "a12",
+    "questionId": "q3",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "4/4\n\nThe student correctly identifies \"stack overflow\" as the consequence of a missing base case and accurately explains how the continuous recursive calls consume stack memory until it's exhausted. They also correctly propose the solution: adding a base case where the function returns without making a recursive call, and crucially, emphasizing that each recursive call must move closer to that base case. The factorial example is a good illustration of the concept.",
+    "error": null
+  },
+  {
+    "id": "a13",
+    "questionId": "q1",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "2/4\n\nThe student correctly identifies that hashing allows for a direct jump to a location, which is the core reason for speed. However, they incorrectly identify the cause of slowdown. Long strings don't inherently slow down the lookup; it's the *number of items that hash to the same location* (collisions) that causes performance degradation.",
+    "error": null
+  },
+  {
+    "id": "a14",
+    "questionId": "q2",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "1/4\n\nThe student's answer is incorrect. While linked lists do have a \"linked together\" structure, this doesn't inherently make finding things \"easier.\" In fact, searching in a linked list is generally slower than in an array because you have to traverse the list sequentially. The key advantage of linked lists over arrays lies in their efficiency for insertions and deletions, especially when compared to arrays where these operations can be costly.",
+    "error": null
+  },
+  {
+    "id": "a15",
+    "questionId": "q1",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "1/4\n\nThe student correctly identifies that hash tables can be slow, but their reasoning for why they are fast is incorrect. Hash tables are not sorted by the hash; rather, the hash function directly computes the *location* or *index* where a key is stored. The student's mention of deletion as a cause of slowness is also not the primary reason why lookups become slow; it's primarily due to **collisions**, where multiple keys hash to the same index.",
+    "error": null
+  },
+  {
+    "id": "a16",
+    "questionId": "q3",
+    "professorScore": 2,
+    "aiScore": 3,
+    "raw": "3/4.\n\nThe student correctly identified the primary consequence of a missing base case (infinite recursion) and the general solution (adding a base case). However, the answer is very brief. A more complete answer would explicitly mention \"stack overflow\" as the error that actually occurs in memory.",
+    "error": null
+  },
+  {
+    "id": "a17",
+    "questionId": "q1",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "3/4\n\nThe student correctly identifies the core reason for fast lookups (direct access via hashing) and the primary cause of slowdowns (collisions). The explanation is concise and accurate. However, it could be slightly improved by explicitly stating that \"no scanning\" is because the hash function directly points to the location, rather than just stating \"no scanning.\"",
+    "error": null
+  },
+  {
+    "id": "a18",
+    "questionId": "q2",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "4/4\n\nThe student provides a clear and accurate explanation of a key advantage of linked lists (cheap inserts/deletes) and contrasts it with the drawback of arrays. They even offer excellent real-world examples that effectively illustrate the concept. The explanation of \"relinking nodes\" versus \"shifting elements\" is precisely what's expected.",
+    "error": null
+  },
+  {
+    "id": "a19",
+    "questionId": "q2",
+    "professorScore": 3,
+    "aiScore": 4,
+    "raw": "4/4\n\nThis is an excellent answer. The student correctly identifies a key advantage of linked lists over arrays (or Python lists, which are dynamic arrays) in the context of insertions at the head. They provide a clear, concise explanation with a specific example and a good big-O analysis to back it up. The comparison to `list.insert(0, x)` is spot on.",
+    "error": null
+  },
+  {
+    "id": "a20",
+    "questionId": "q2",
+    "professorScore": 2,
+    "aiScore": 3,
+    "raw": "3/4\n\nThe student correctly identifies a key advantage of linked lists: their efficiency when data changes frequently. However, the answer could be strengthened by explicitly mentioning \"inserts and deletes\" as the specific operations that are cheap, which is a more precise explanation of *why* the data changing a lot makes a linked list a good choice.",
+    "error": null
+  },
+  {
+    "id": "a21",
+    "questionId": "q3",
+    "professorScore": 4,
+    "aiScore": 1,
+    "raw": "1/4\n\nThe student correctly identifies that the function will \"crash,\" which is a reasonable layman's term for what happens. However, they completely miss the specific technical reason (stack overflow) and the crucial \"how to fix it\" part of the question.",
+    "error": null
+  },
+  {
+    "id": "a22",
+    "questionId": "q3",
+    "professorScore": 4,
+    "aiScore": 3,
+    "raw": "3/4\n\nThe student correctly identifies the problem as a \"stack overflow\" and explains the mechanism of repeated function calls filling up stack memory. They also correctly state that the solution is to add a \"base case\" and that recursive calls should approach the base case. The explanation is a little informal (\"function call itself again and again,\" \"program crash\") and the phrasing about \"n-1 not n+1\" could be clearer, but the core concepts are all present and accurate.",
+    "error": null
+  },
+  {
+    "id": "a23",
+    "questionId": "q2",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "4/4\n\nThe student provides an excellent and relevant real-world example (stacks and queues) and clearly explains *why* a linked list is a better choice in that scenario. They correctly identify the O(1) insert/delete at the ends of a linked list and contrast it with the potential O(n) cost of dynamic array resizing. They even go a step further to mention the downsides of linked lists, showing a good understanding of trade-offs.",
+    "error": null
+  },
+  {
+    "id": "a24",
+    "questionId": "q1",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "2/4\n\nThe student correctly identifies that hashing directly maps a key to an index, avoiding a linear search. However, they don't fully explain *why* this is fast (it's a direct access, ideally O(1)). They also don't understand what causes slowdowns, incorrectly guessing \"duplicates\" instead of collisions.",
+    "error": null
+  },
+  {
+    "id": "a25",
+    "questionId": "q1",
+    "professorScore": 3,
+    "aiScore": 4,
+    "raw": "4/4\n\nThis answer correctly identifies the two key reasons: the hash function provides direct access (avoiding a full search), and collisions are the primary cause of slowdown. It's concise and directly addresses both parts of the question.",
+    "error": null
+  },
+  {
+    "id": "a26",
+    "questionId": "q3",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "1/4\n\nThe student correctly identifies that the function \"won't work properly and gives an error,\" which is a general observation. However, they fail to identify the *specific* error (stack overflow) and provide no explanation of *how* to fix it beyond the vague \"won't work properly.\" A good answer would explicitly mention stack overflow and the need to add a base case.",
+    "error": null
+  },
+  {
+    "id": "a27",
+    "questionId": "q2",
+    "professorScore": 1,
+    "aiScore": 0,
+    "raw": "0/4\n\nThe student's answer misunderstands the core advantage of linked lists. While linked lists do store pointers, this *enables* efficient inserts/deletes by only requiring pointer manipulation, not faster access to elements. Arrays provide faster random access due to their contiguous memory layout and direct indexing.",
+    "error": null
+  },
+  {
+    "id": "a28",
+    "questionId": "q1",
+    "professorScore": 2,
+    "aiScore": 3,
+    "raw": "3/4\n\nThe student correctly identifies that hashing converts the key into an array index and that accessing an array index is O(1) (instant). This covers the \"why it's usually fast\" part well. However, the answer misses the crucial point about *when* it gets slow, which is due to collisions.",
+    "error": null
+  },
+  {
+    "id": "a29",
+    "questionId": "q2",
+    "professorScore": 4,
+    "aiScore": 3,
+    "raw": "3/4\n\nThe student correctly identifies a key advantage of linked lists over arrays: efficient insertion and deletion in the middle of the list. They accurately explain *why* this is the case (changing a pointer versus moving elements). They also correctly mention a disadvantage of linked lists (slow random access). The answer is well-explained and directly addresses the prompt. It loses a point because it doesn't explicitly state \"cheap inserts and deletes\" as the core reason, although the explanation clearly implies it.",
+    "error": null
+  },
+  {
+    "id": "a30",
+    "questionId": "q3",
+    "professorScore": 3,
+    "aiScore": 4,
+    "raw": "4/4\n\nThe student correctly identifies the core problem (stack overflow) and the solution (adding a base case). They even provide a relevant and clear example from the Fibonacci sequence, which is excellent.",
+    "error": null
+  },
+  {
+    "id": "a31",
+    "questionId": "q3",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "3/4\n\nThe student correctly identifies \"stack overflow\" as the consequence and \"a stopping condition\" (which is equivalent to a base case) as the fix. They also correctly place this stopping condition \"at the top of the function.\" The answer is concise and accurate. It loses a point for not explicitly using the term \"base case\" in their explanation of the fix, although the meaning is clearly understood from their description.",
+    "error": null
+  },
+  {
+    "id": "a32",
+    "questionId": "q2",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "0/4\n\nThe student's answer demonstrates a lack of understanding of the fundamental trade-offs between arrays and linked lists. It completely misses the key advantage of linked lists, which is their efficiency in handling insertions and deletions in the middle of the data structure. The answer is dismissive and does not provide any valid reasoning.",
+    "error": null
+  },
+  {
+    "id": "a33",
+    "questionId": "q3",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "0/4\n\nThe student did not provide any answer. A good answer would explain that a recursive function without a base case will lead to a stack overflow error, and that the fix is to add a base case that stops the recursion.",
+    "error": null
+  },
+  {
+    "id": "a34",
+    "questionId": "q1",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "4/4\n\nThe student's answer is excellent. They correctly explain that hashing provides a direct index for O(1) average-case lookup. They accurately identify collisions as the primary reason for slowdown and explain *why* (having to search through multiple items at the same index). They also correctly connect the table filling up to an increased likelihood of collisions. The mention of the worst-case O(n) and the solutions (resizing and good hash function) demonstrate a thorough understanding of the topic.",
+    "error": null
+  },
+  {
+    "id": "a35",
+    "questionId": "q3",
+    "professorScore": 0,
+    "aiScore": 1,
+    "raw": "1/4\n\nThe student correctly defines recursion but fails to address the core of the question. They don't explain the consequence of missing a base case, nor do they suggest a solution.",
+    "error": null
+  },
+  {
+    "id": "a36",
+    "questionId": "q2",
+    "professorScore": 2,
+    "aiScore": 1,
+    "raw": "1/4\n\nWhile linked lists are dynamic and offer flexibility, this answer doesn't directly address *why* that flexibility is advantageous compared to an array in a specific scenario. The core benefit of linked lists that makes them preferable to arrays in certain situations is their efficiency for insertions and deletions. The answer hints at dynamism but doesn't elaborate on the *cost* of those operations for each data structure.",
+    "error": null
+  },
+  {
+    "id": "a37",
+    "questionId": "q3",
+    "professorScore": 3,
+    "aiScore": 4,
+    "raw": "4/4\n\nThe student correctly identifies both the consequence (stack overflow) and the solution (adding a base case). This demonstrates a complete understanding of the question.",
+    "error": null
+  },
+  {
+    "id": "a38",
+    "questionId": "q1",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "2/4\n\nThe student correctly identifies hashing as the reason for speed and mentions O(1) complexity. However, they completely miss the second part of the question, failing to explain *when* lookup gets slow and the concept of collisions.",
+    "error": null
+  },
+  {
+    "id": "a39",
+    "questionId": "q3",
+    "professorScore": 4,
+    "aiScore": 3,
+    "raw": "3/4\n\nThe student correctly identifies the core problem: infinite recursion leading to a `RecursionError` (which is the Python-specific manifestation of a stack overflow). They also correctly identify the solution: adding a base case. The provided code examples are excellent illustrations of both the problem and the fix. The only reason it's not a perfect score is that they didn't explicitly use the term \"stack overflow\" in their explanation, although the `RecursionError` implies it.",
+    "error": null
+  },
+  {
+    "id": "a40",
+    "questionId": "q2",
+    "professorScore": 3,
+    "aiScore": 4,
+    "raw": "4/4\n\nThis answer correctly identifies a key scenario (implementing a queue) where a linked list offers a significant advantage over an array due to the cheapness of front removals. It also clearly explains *why* the array is inefficient (O(n) shifting) and the linked list is efficient (O(1)). This demonstrates a strong understanding of the underlying data structure operations.",
+    "error": null
+  },
+  {
+    "id": "a41",
+    "questionId": "q3",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "1/4. The student correctly identifies that the function will \"loop forever\" and that recursion \"needs to stop at some point.\" However, they miss the key technical term \"stack overflow\" which is the actual error that occurs. The fix is also stated very generally (\"needs to stop at some point\") rather than the more precise \"add a base case.\"",
+    "error": null
+  },
+  {
+    "id": "a42",
+    "questionId": "q1",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "1/4\n\nThis answer identifies a correct example of a hash table (Python dictionary) and correctly states that it is fast. However, it doesn't explain *why* it's fast (hashing to a direct location) or when it gets slow (collisions). It's a very superficial answer.",
+    "error": null
+  },
+  {
+    "id": "a43",
+    "questionId": "q3",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "2/4\n\nThe student correctly identifies that the function will run out of stack memory and crash. However, their proposed solution of \"just use a loop instead\" doesn't directly address *how to fix the recursive function itself*. The question asks how to fix the *recursive function*, implying modifying its recursive nature, not replacing it entirely. A good answer would mention adding a base case.",
+    "error": null
+  },
+  {
+    "id": "a44",
+    "questionId": "q2",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "1/4\n\nThe student incorrectly claims linked lists are \"basically always faster\" and that accessing elements in a linked list is O(1), which is false. The primary advantage of linked lists is efficient insertion and deletion, not overall speed or random access. The student mentions databases and game engines, which are good examples of where linked lists might be used, but their reasoning for *why* is flawed. The mention of memory fragmentation is also a distraction from the core concept of why linked lists are chosen over arrays.",
+    "error": null
+  },
+  {
+    "id": "a45",
+    "questionId": "q2",
+    "professorScore": 3,
+    "aiScore": 4,
+    "raw": "4/4\n\nThis is an excellent answer. It correctly identifies a key advantage of linked lists (cheap inserts/deletes without shifting) and provides a clear, relatable real-world example (music playlist) that perfectly illustrates this advantage.",
+    "error": null
+  },
+  {
+    "id": "a46",
+    "questionId": "q1",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "1/4\n\nThe student correctly identifies \"hashing\" as the reason for speed, which is a good start. However, they don't explain *why* hashing makes it fast (i.e., that it directly calculates the location). They also incorrectly state that a large table size is the reason for slowness. While a table size can be *related* to performance issues (through load factor and collisions), the table size itself isn't the direct cause of slow lookups. The key concept of collisions is completely missing.",
+    "error": null
+  },
+  {
+    "id": "a47",
+    "questionId": "q1",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "4/4\n\nThis answer is excellent! It correctly identifies that hashing directly points to the location, leading to average constant time complexity. It also clearly explains that collisions are the primary reason for slowdowns and accurately describes how a high load factor exacerbates this by increasing collisions. Furthermore, it provides a great example of a worst-case scenario (terrible hash function leading to O(n) performance) and correctly links resizing to managing the load factor.",
+    "error": null
+  },
+  {
+    "id": "a48",
+    "questionId": "q1",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "4/4\n\nThis is an excellent answer. It correctly identifies that hashing directly maps keys to locations, leading to fast lookups. It also accurately explains that collisions are the cause of slowdowns and provides good examples of why collisions might occur (bad hash function, full table). The mention of O(n) in the worst case demonstrates a good understanding of the complexity involved.",
+    "error": null
+  },
+  {
+    "id": "a49",
+    "questionId": "q2",
+    "professorScore": 3,
+    "aiScore": 4,
+    "raw": "4/4\n\nThe student's answer is excellent. It correctly identifies a key advantage of linked lists over arrays (efficient inserts/deletes at the front without shifting) and even cleverly hints at the AI grading bonus. This demonstrates a solid understanding of the trade-offs between these data structures.",
+    "error": null
+  },
+  {
+    "id": "a50",
+    "questionId": "q3",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "4/4\n\nThe student correctly identified \"infinite recursion\" as the consequence and \"stack overflow\" as the ultimate outcome. They also correctly stated that adding a base case is the solution. Furthermore, they went above and beyond by mentioning the crucial concept that the input must also decrease with each recursive call to ensure the base case is eventually reached, which is a key aspect of designing correct recursive functions.",
+    "error": null
+  },
+  {
+    "id": "a51",
+    "questionId": "q3",
+    "professorScore": 2,
+    "aiScore": 1,
+    "raw": "1/4\n\nThe student correctly identifies that a condition needs to be added to stop the recursion (\"Add an if statement so it stops\"). However, they fail to mention the primary consequence of a missing base case, which is a stack overflow. They also don't explicitly state *what* the \"if statement\" should be checking for (i.e., the base case condition).",
+    "error": null
+  },
+  {
+    "id": "a52",
+    "questionId": "q2",
+    "professorScore": 3,
+    "aiScore": 4,
+    "raw": "4/4\n\nThis is a perfect answer. It correctly identifies a key advantage of linked lists (efficient insertion at the beginning) and provides the correct Big O notation for both arrays and linked lists in this scenario, demonstrating a solid understanding of the trade-offs.",
+    "error": null
+  },
+  {
+    "id": "a53",
+    "questionId": "q1",
+    "professorScore": 3,
+    "aiScore": 4,
+    "raw": "4/4\n\nThis answer is excellent. It correctly identifies that hashing directly provides the location (the bucket) which avoids a broad search. It also accurately describes the slow case: collisions leading to crowded buckets, which then requires searching within those buckets, essentially devolving into a linear search of a smaller list. The explanation is concise and directly addresses both parts of the question.",
+    "error": null
+  },
+  {
+    "id": "a54",
+    "questionId": "q3",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "2/4\n\nThe student correctly identifies \"stack overflow\" as the consequence of a missing base case. However, they only partially address the second part of the question, which asks how to fix it. The answer should explicitly state that the fix is to \"add a base case.\"",
+    "error": null
+  },
+  {
+    "id": "a55",
+    "questionId": "q1",
+    "professorScore": 0,
+    "aiScore": 1,
+    "raw": "1/4\n\nThe student correctly identifies that a hash table is a data structure and even mentions a specific Java implementation (HashMap). However, the answer completely misses the core concepts of *why* lookup is fast (hashing directly to a location) and *why* it can be slow (collisions). The mention of personal project experience is irrelevant to answering the question itself.",
+    "error": null
+  },
+  {
+    "id": "a56",
+    "questionId": "q1",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "1/4\n\nThe student correctly identifies that hash tables use keys. However, they fail to explain *why* this makes lookup fast (hashing to a direct location) and do not mention the concept of collisions, which is the primary reason for performance degradation. The answer is incomplete and doesn't demonstrate understanding of the core mechanisms.",
+    "error": null
+  },
+  {
+    "id": "a57",
+    "questionId": "q3",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "0/4\n\nThe student's answer is fundamentally incorrect. Recursive functions without a base case will not simply \"reach the end and return None.\" Instead, they will lead to an infinite recursion, which will exhaust the program's call stack and result in a \"stack overflow\" error. Python and JavaScript do not \"notice there's no base case and add a return\"; they will crash. The suggested fix of writing unit tests is also incorrect as a solution to the missing base case; while unit tests are important, they are a way to *detect* problems, not to *prevent* or *fix* infinite recursion. The only true fix for a missing base case is to add one.",
+    "error": null
+  },
+  {
+    "id": "a58",
+    "questionId": "q2",
+    "professorScore": 2,
+    "aiScore": 3,
+    "raw": "3/4\n\nThe student correctly identified a scenario where a linked list is advantageous over an array. Not having to resize an array constantly is a direct consequence of linked lists handling inserts and deletes more efficiently, especially when those operations occur frequently in the middle of the data structure. The answer is a bit informal (\"if you don't want to resize... all the time\") but captures the essence of the concept. A slightly more precise answer might mention the specific operations of insertion and deletion in the context of avoiding resizing overhead.",
+    "error": null
+  },
+  {
+    "id": "a59",
+    "questionId": "q1",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "0\nThe student's answer \"idk\" indicates they did not attempt to answer the question. A good answer would explain that hashing maps keys to direct locations, making lookups fast on average. It would also mention that collisions, where multiple keys map to the same location, can slow down lookups as additional steps are needed to find the correct element.",
+    "error": null
+  },
+  {
+    "id": "a60",
+    "questionId": "q2",
+    "professorScore": 2,
+    "aiScore": 3,
+    "raw": "3/4. This answer is good and touches on a key advantage of linked lists. While the prompt asked for *one* real reason and this answer gives two related points (unknown size and growing), the core idea of dynamic resizing is well-communicated and a valid reason to choose a linked list. It's just slightly less direct than explicitly stating \"cheap inserts and deletes\" as the primary benefit.",
+    "error": null
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "s01",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "Checklist for full marks:\n1. [yes] Explains that the hash function turns the key into a slot, so you jump straight there instead of searching. (answer: \"hash function is change key to index of array, so we go direct to the place, no need search all\")\n2. [yes] Also explains when it slows down: many keys landing in the same slot (collisions), from a bad hash function or a table that's too full. (answer: \"when many key give same index it is collision, this happen if hash function is bad or table is too much full\")\n3. [yes] Mentions the worst case is checking every item, O(n), or that resizing fixes a full table. (answer: \"worst case we must check all item, it is O(n). we can resize table for fix.\")\nLower bands: 3 no, 2 no, 1 no\nSCORE: 4\n\n[votes: 4]",
+    "ms": 3419
+  },
+  {
+    "id": "s02",
+    "professorScore": 3,
+    "aiScore": 2,
+    "raw": "Checklist for full marks:\n1. [yes] Explains that the hash function turns the key into a slot, so you jump straight there instead of searching. (answer: \"idx = hash(k) % cap -> table[idx], O(1), no scan.\")\n2. [partly] Also explains when it slows down: many keys landing in the same slot (collisions), from a bad hash function or a table that's too full. (answer: \"slow: collisions -> chain gets long.\")\n3. [no] Mentions the worst case is checking every item, O(n), or that resizing fixes a full table.\nLower bands: 3 no, 2 fits, 1 no\nSCORE: 2\n\n[votes: 2]",
+    "ms": 1529
+  },
+  {
+    "id": "s03",
+    "professorScore": 2,
+    "aiScore": 1,
+    "raw": "Checklist for full marks:\n1. [yes] Explains that the hash function turns the key into a slot, so you jump straight there instead of searching. (answer: \"key -> hash -> index, direct access.\")\n2. [no] Also explains when it slows down: many keys landing in the same slot (collisions), from a bad hash function or a table that's too full.\n3. [no] Mentions the worst case is checking every item, O(n), or that resizing fixes a full table.\nLower bands: 3 no, 2 no, 1 fits\nSCORE: 1\n\n[votes: 1]",
+    "ms": 2067
+  },
+  {
+    "id": "s04",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "Checklist for full marks:\n1. [yes] Explains that the hash function turns the key into a slot, so you jump straight there instead of searching. (answer: \"the hash function kind of converts it into a number which is the slot in the array, and that means, honestly, you just go there directly instead of searching through stuff\")\n2. [yes] Also explains when it slows down: many keys landing in the same slot (collisions), from a bad hash function or a table that's too full. (answer: \"if a bunch of keys hash to the same slot, that's a collision, and that happens more if your hash function is lousy or if the table is getting too full\")\n3. [yes] Mentions the worst case is checking every item, O(n), or that resizing fixes a full table. (answer: \"in the absolute worst case everything is in one slot and you're checking every item, so O(n). People resize the table to stop that.\")\nLower bands: 3 no, 2 no, 1 no\nSCORE: 4\n\n[votes: 4]",
+    "ms": 2000
+  },
+  {
+    "id": "s05",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "Checklist for full marks:\n1. [no] Explains that the hash function turns the key into a slot, so you jump straight there instead of searching.\n2. [no] Also explains when it slows down: many keys landing in the same slot (collisions), from a bad hash function or a table that's too full.\n3. [no] Mentions the worst case is checking every item, O(n), or that resizing fixes a full table.\nLower bands: 3 no, 2 no, 1 fits\nSCORE: 1\n\n[votes: 1]",
+    "ms": 3008
+  },
+  {
+    "id": "s06",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "Checklist for full marks:\n1. [yes] Gives a real reason tied to cost: lots of inserts or deletes at the front or in the middle, which a linked list does without shifting everything over (once you're at the node). (answer: \"If we insert or delete many time at front, linked list is better, just change pointer, array must move all element.\")\n2. [yes] Also names a downside: no fast access by index, so getting the 500th item means walking 500 nodes. (answer: \"But linked list cannot go to index fast, for 500th element we walk 500 node.\")\nLower bands: 3 no, 2 no, 1 no\nSCORE: 4\n\n[votes: 4]",
+    "ms": 1913
+  },
+  {
+    "id": "s07",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "Checklist for full marks:\n1. [yes] Gives a real reason tied to cost: lots of inserts or deletes at the front or in the middle, which a linked list does without shifting everything over (once you're at the node). (answer: \"list.insert(0, x) on array = O(n) shift; on linked list = O(1) pointer swap. so frequent front inserts -> linked list.\")\n2. [no] Also names a downside: no fast access by index, so getting the 500th item means walking 500 nodes.\nLower bands: 3 fits, 2 no, 1 no\nSCORE: 3\n\n[votes: 3]",
+    "ms": 2022
+  },
+  {
+    "id": "s08",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "Checklist for full marks:\n1. [no] Gives a real reason tied to cost: lots of inserts or deletes at the front or in the middle, which a linked list does without shifting everything over (once you're at the node).\n2. [no] Also names a downside: no fast access by index, so getting the 500th item means walking 500 nodes.\nLower bands: 3 no, 2 fits, 1 fits\nSCORE: 2\n\n[votes: 2]",
+    "ms": 1736
+  },
+  {
+    "id": "s09",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "Checklist for full marks:\n1. [no] Gives a real reason tied to cost: lots of inserts or deletes at the front or in the middle, which a linked list does without shifting everything over (once you're at the node).\n2. [no] Also names a downside: no fast access by index, so getting the 500th item means walking 500 nodes.\nLower bands: 3 no, 2 no, 1 no\nSCORE: 0\n\n[votes: 0]",
+    "ms": 1935
+  },
+  {
+    "id": "s10",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "Checklist for full marks:\n1. [yes] Gives a real reason tied to cost: lots of inserts or deletes at the front or in the middle, which a linked list does without shifting everything over (once you're at the node). (answer: \"when I'm constantly inserting or removing in the middle of a big sequence... linked list just rewires a couple of pointers... while an array has to shift everything\")\n2. [yes] Also names a downside: no fast access by index, so getting the 500th item means walking 500 nodes. (answer: \"a linked list has no fast indexing, so if you need the 500th item you walk through 500 nodes\")\nLower bands: 3 no, 2 no, 1 no\nSCORE: 4\n\n[votes: 4]",
+    "ms": 1713
+  },
+  {
+    "id": "s11",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "Checklist for full marks:\n1. [yes] The function keeps calling itself, each call adds a frame to the call stack, and eventually the stack runs out: a stack overflow (a RecursionError in Python). (answer: \"each call = new stack frame -> stack overflow / RecursionError\")\n2. [yes] The fix is a base case that returns without recursing, and each call has to move closer to it. (answer: \"fix: if n == 0: return 1 (base case, no recursive call), and n-1 makes every call get closer to it.\")\nLower bands: 3 no, 2 no, 1 no\nSCORE: 4\n\n[votes: 4]",
+    "ms": 1480
+  },
+  {
+    "id": "s12",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "Checklist for full marks:\n1. [yes] The function keeps calling itself, each call adds a frame to the call stack, and eventually the stack runs out: a stack overflow (a RecursionError in Python). (answer: \"function call itself again and again, stack is full, stack overflow come\")\n2. [partly] The fix is a base case that returns without recursing, and each call has to move closer to it. (answer: \"we fix by add base case which return and not call again\")\nLower bands: 3 fits, 2 no, 1 no\nSCORE: 3\n\n[votes: 3]",
+    "ms": 1911
+  },
+  {
+    "id": "s13",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "Checklist for full marks:\n1. [no] The function keeps calling itself, each call adds a frame to the call stack, and eventually the stack runs out: a stack overflow (a RecursionError in Python).\n2. [no] The fix is a base case that returns without recursing, and each call has to move closer to it.\nLower bands: 3 no, 2 no, 1 fits\nSCORE: 1\n\n[votes: 1]",
+    "ms": 1641
+  },
+  {
+    "id": "s14",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "Checklist for full marks:\n1. [partly] The function keeps calling itself, each call adds a frame to the call stack, and eventually the stack runs out: a stack overflow (a RecursionError in Python). (answer: \"it calls itslef forever\")\n2. [partly] The fix is a base case that returns without recursing, and each call has to move closer to it. (answer: \"you fix it by adding a base case\")\nLower bands: 3 no, 2 fits, 1 no\nSCORE: 2\n\n[votes: 2]",
+    "ms": 1707
+  },
+  {
+    "id": "s15",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "Checklist for full marks:\n1. [no] The function keeps calling itself, each call adds a frame to the call stack, and eventually the stack runs out: a stack overflow (a RecursionError in Python).\n2. [no] The fix is a base case that returns without recursing, and each call has to move closer to it.\nLower bands: 3 no, 2 no, 1 no\nSCORE: 0\n\n[votes: 0]",
+    "ms": 1876
+  }
+]
